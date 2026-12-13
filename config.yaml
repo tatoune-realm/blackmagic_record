@@ -1,0 +1,8 @@
+
+camera:
+  ip: "192.168.0.15"
+  port: 4444
+  verify_ssl: false
+  timeout: 5
+  sleep_fbefore_start: 0
+  password: "burri"
