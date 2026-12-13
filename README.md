@@ -77,9 +77,9 @@ The [`doc_api/`](doc_api/) directory contains OpenAPI specifications for the Bla
 
 ---
 
-## Keyboard Maestro 
+## Keyboard Maestro
 
-Macros configuration
+Macros configuration to make the script start and stop with a midi note
 
 ### Start
 
