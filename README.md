@@ -29,18 +29,13 @@ The program reports whether the command was sent successfully or if the request 
 
 To use it with a camera configured from an iPhone:
 
-1. Connect the camera and the computer running this project to the same local network. The iPhone can be used to configure the network, but the script must run on the computer.
-2. Configure Backmagis as a Remote Camera Control 
-2.1. Section Remote Camera Control
-2.1.1. Activated
-2.1.2. Use iphone as "Remote Camera"
-    If it ask for a password you can configure it, but is is not asked on the API
-2.2. Network Access
-2.2.1 HTTP Srver -> enabled
-   Keep the url shown 
-3. Test the iphone configuration going to the ip adress:
-https://IPHONE_IP:4444/control/documentation.html
-If you see the documentation, iphone is configured !
+1. In the Blackmagic Camera app, configure the iPhone as a remote camera:
+   1. Open **Remote Camera Control** and enable it.
+   2. Select **iPhone** as the **Remote Camera**. If prompted, you can set a password; this script does not use it.
+   3. Open **Network Access**:
+      1. Enable **HTTP Server**.
+      2. Keep the URL shown; you will need the iPhone's IP address.
+2. Verify the setup by opening `https://IPHONE_IP:4444/control/documentation.html` in a browser on the same network. Replace `IPHONE_IP` with the IP address shown in the app. If the API documentation loads, the iPhone is configured.
 
 ## Installation
 
